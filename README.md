@@ -26,7 +26,7 @@
 
 I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes best after dark.
 
-- 🧠 Currently learning **AI / ML**
+- 🧠 Currently learning **AI / ML**, lately fine-tuning **vision-language models** for robot navigation
 - 🏆 Hackathon regular: see the highlights below
 - 🛠️ Building full-stack apps with **TypeScript, React and Python**
 - ☕ Fuelled by **coffee** and late nights
@@ -76,10 +76,16 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API">
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/Qwen2.5--VL-615CED?style=for-the-badge" alt="Qwen2.5-VL">
+  <img src="https://img.shields.io/badge/LoRA_%2F_PEFT-FF6F00?style=for-the-badge" alt="LoRA / PEFT">
+  <img src="https://img.shields.io/badge/CLIP-412991?style=for-the-badge" alt="CLIP">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab">
 </p>
 
 **Tools & Platforms**
@@ -99,7 +105,7 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
 
 ---
 
-## 🏆 Hackathon Highlights (9 Hackathons Joined)
+## 🏆 Hackathon Highlights (10 Hackathons Joined)
 
 <details open>
 <summary>🏆 <b>View all hackathon highlights</b></summary>
@@ -190,6 +196,13 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
       <td>IBM Bob 2.0 Hackathon 2026</td>
       <td>ChatToPR: AI developer tool that turns a Slack incident thread into a GitHub Pull Request automatically</td>
       <td><a href="https://github.com/TeyYongZhun/ChatToPR">Repository</a></td>
+    </tr>
+    <tr>
+      <td align="center">10</td>
+      <td>📜 <b>Participant</b> (Rank 42 / 122)</td>
+      <td>RoboWorld 2026 Challenge @ NeurIPS 2026 (Track 1: WorldNav)</td>
+      <td>WorldNav: fine-tuned Qwen2.5-VL-3B with LoRA to predict a robot's full driving route from one camera image and a language instruction</td>
+      <td><a href="https://github.com/TeyYongZhun/worldnav-roboworld2026">Repository</a></td>
     </tr>
   </tbody>
 </table>
