@@ -105,7 +105,7 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
 
 ---
 
-## 🏆 Hackathon Highlights (10 Hackathons Joined)
+## 🏆 Hackathon Highlights (11 Hackathons Joined)
 
 <details open>
 <summary>🏆 <b>View all hackathon highlights</b></summary>
@@ -204,6 +204,13 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
       <td>WorldNav: fine-tuned Qwen2.5-VL-3B with LoRA to predict a robot's full driving route from one camera image and a language instruction</td>
       <td><a href="https://github.com/TeyYongZhun/worldnav-roboworld2026">Repository</a></td>
     </tr>
+    <tr>
+      <td align="center">11</td>
+      <td>📜 <b>Participant</b></td>
+      <td>10Alytics Global Hackathon 2026</td>
+      <td>CareWatch: AI early warning for ICU demand, an XGBoost model that forecasts each health system's ICU occupancy a quarter ahead so authorities can move beds, staff and supplies before shortages</td>
+      <td><a href="https://github.com/TeyYongZhun/CareWatch">Repository</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -214,8 +221,8 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TeyYongZhun&show_icons=true&theme=tokyonight&hide_border=true&title_color=7DF9FF&icon_color=FFB86C" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeyYongZhun&layout=compact&theme=tokyonight&hide_border=true&title_color=7DF9FF" alt="Top languages">
+  <img height="170" src="profile/stats.svg" alt="GitHub stats">
+  <img height="170" src="profile/top-langs.svg" alt="Top languages">
 </p>
 
 <p align="center">
