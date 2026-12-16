@@ -136,7 +136,7 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
 
 ---
 
-## 🏆 Hackathon Highlights (11 Hackathons Joined)
+## 🏆 Hackathon Highlights (12 Hackathons Joined)
 
 <details open>
 <summary>🏆 <b>View all hackathon highlights</b></summary>
@@ -241,6 +241,13 @@ I'm a **student, developer and builder** from **Malaysia 🇲🇾** who codes be
       <td>10Alytics Global Hackathon 2026</td>
       <td>CareWatch: AI early warning for ICU demand, an XGBoost model that forecasts each health system's ICU occupancy a quarter ahead so authorities can move beds, staff and supplies before shortages</td>
       <td><a href="https://github.com/TeyYongZhun/CareWatch">Repository</a></td>
+    </tr>
+    <tr>
+      <td align="center">12</td>
+      <td>📜 <b>Participant</b></td>
+      <td>IlmuCode Hackathon 2026</td>
+      <td>LetsMeet: Telegram group bot that picks up when friends are free from the chat, suggests three times to vote on, and pins the winner with a calendar invite</td>
+      <td><a href="https://github.com/TeyYongZhun/LetsMeet_Hackathon">Repository</a></td>
     </tr>
   </tbody>
 </table>
